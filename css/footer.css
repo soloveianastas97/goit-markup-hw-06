@@ -135,7 +135,10 @@ background: #31d0aa;
   text-align: left;
 }
 .subscribe-title{
-  text-align: center;
+  text-align: left;
+}
+.footer-social .social-list{
+  justify-content: flex-start;
 }
 .subscribe-form{
     flex-direction: row;

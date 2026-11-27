@@ -31,6 +31,11 @@
         <a class="logo header-logo" href="./index.html">
           <span class="accent">Web</span>Studio</a
         >
+        <button class="mobile-menu-btn" type="button">
+          <svg class="mobile-menu-btn-icon" width="24" height="24">
+            <use href="./images/icons.svg#burger-menu"></use>
+          </svg>
+        </button>
         <nav class="header-nav">
           <ul class="header-list">
             <!-- Features -->
@@ -151,7 +156,9 @@
             <li class="team-item">
               <img
                 class="team-image"
-                src="./images/team/team-1.jpg"
+                src="./images/team/team-1team.jpg"
+                srcset="./images/team/team-1team.jpg 1x,
+                ./images/team/team-1team@2x.jpg 2x "
                 alt="Mark Guerrero"
                 width="264"
                 height="260"
@@ -194,7 +201,9 @@
             <li class="team-item">
               <img
                 class="team-image"
-                src="./images/team/team-2.jpg"
+                src="./images/team/team-2team.jpg"
+                srcset="./images/team/team-2team.jpg 1x,
+                ./images/team/team-2team@2x.jpg 2x "
                 alt="Tom Ford"
                 width="264"
                 height="260"
@@ -237,7 +246,9 @@
             <li class="team-item">
               <img
                 class="team-image"
-                src="./images/team/team-3.jpg"
+                src="./images/team/team-3team.jpg"
+                srcset="./images/team/team-3team.jpg 1x,
+                ./images/team/team-3team@2x.jpg 2x "
                 alt="Camila Garcia"
                 width="264"
                 height="260"
@@ -280,7 +291,9 @@
             <li class="team-item">
               <img
                 class="team-image"
-                src="./images/team/team-4.jpg"
+                src="./images/team/team-4team.jpg"
+                srcset="./images/team/team-4team.jpg 1x,
+                ./images/team/team-4team@2x.jpg 2x "
                 alt="Daniel Wilson"
                 width="264"
                 height="260"
@@ -333,7 +346,9 @@
               <div class="portfolio-image-wrapper">
                 <img
                   class="portfolio-image"
-                  src="./images/portfolio/portfolio-1.jpg"
+                  src="./images/portfolio/portfolioportfolio1x1+.jpg"
+                  srcset="./images/portfolio/portfolioportfolio1x1+.jpg 1x,
+                  ./images/portfolio/portfolio@2x1+.jpg 2x"
                   alt="Banking application interface"
                   width="360"
                   height="300"
@@ -349,7 +364,10 @@
               <div class="portfolio-image-wrapper">
                 <img
                   class="portfolio-image"
-                  src="./images/portfolio/portfolio-2.jpg"
+                  src="./images/portfolio/portfolioportfolio1x-1.jpg"
+                  srcset="./images/portfolio/portfolioportfolio1x-1.jpg 1x,
+                  ./images/portfolio/portfolio@2x-1.jpg 2x"
+                
                   alt="Contactless payment by smartphone"
                   width="360"
                   height="300"
@@ -366,7 +384,9 @@
               <div class="portfolio-image-wrapper">
                 <img
                   class="portfolio-image"
-                  src="./images/portfolio/portfolio-3.jpg"
+                  src="./images/portfolio/portfolioportfolio1x-2.jpg"
+                  srcset="./images/portfolio/portfolioportfolio1x-2.jpg 1x,
+                  ./images/portfolio/portfolio@2x-2.jpg 2x"
                   alt="Laptop and smartphone with an app"
                   width="360"
                   height="300"
@@ -383,7 +403,9 @@
               <div class="portfolio-image-wrapper">
                 <img
                   class="portfolio-image"
-                  src="./images/portfolio/portfolio-4.jpg"
+                  src="./images/portfolio/portfolio@2x-3.jpg"
+                   srcset="./images/portfolio/portfolio@2x-3.jpg 1x,
+                   ./images/portfolio/portfolio@2x-3.jpg 2x"
                   alt="Driver holding a steering wheel"
                   width="360"
                   height="300"
@@ -400,7 +422,9 @@
               <div class="portfolio-image-wrapper">
                 <img
                   class="portfolio-image"
-                  src="./images/portfolio/portfolio-5.jpg"
+                  src="./images/portfolio/portfolioportfolio1x-4.jpg"
+                  srcset="./images/portfolio/portfolioportfolio1x-4.jpg 1x,
+                  ./images/portfolio/portfolio@2x-4.jpg 2x"
                   alt="Colorful mobile screen desings"
                   width="360"
                   height="300"
@@ -417,7 +441,9 @@
               <div class="portfolio-image-wrapper">
                 <img
                   class="portfolio-image"
-                  src="./images/portfolio/portfolio-6.jpg"
+                  src="./images/portfolio/portfolioportfolio1x-5.jpg"
+                   srcset="./images/portfolio/portfolioportfolio1x-5.jpg 1x,
+                   ./images/portfolio/portfolio@2x-5.jpg 2x"
                   alt="Woman holding a smartphone"
                   width="360"
                   height="300"
@@ -501,9 +527,81 @@
       </div>
       </div>
     </footer>
+<!-- Mobile menu -->
+<div class="mobile-menu">
+  <div class="mobile-menu-container ">
+    <button class="mobile-menu-close" type="button" aria-label="Close menu">
+      <svg class="mobile-menu-close-icon" width="8" height="8">
+        <use href="./images/icons.svg#close"></use>
+      </svg>
+    </button>
 
+    <nav class="mobile-menu-nav">
+      <ul class="mobile-menu-list">
+        <li class="mobile-menu-item">
+          <a class="mobile-menu-link current" href="#features">Features</a>
+        </li>
+        <li class="mobile-menu-item">
+          <a class="mobile-menu-link" href="#team">Team</a>
+        </li>
+        <li class="mobile-menu-item">
+          <a class="mobile-menu-link" href="#portfolio">Portfolio</a>
+        </li>
+      </ul>
+    </nav>
+    
+    <address class="mobile-menu-address">
+      <ul class="mobile-address-list">
+        <li class="mobile-address-item">
+          <a class="mobile-address-link" href="tel:+110001111111">
+            +11 (000) 111-11-11
+          </a>
+        </li>
+        <li class="mobile-address-item">
+          <a class="mobile-address-link" href="mailto:info@devstudio.com">
+            info@devstudio.com
+          </a>
+        </li>
+      </ul>
+    </address>
+    <ul class="mobile-social-list">
+      <li class="mobile-social-item">
+        <a class="mobile-social-link" href="#" aria-label="Instagram">
+          <svg class="mobile-social-icon" width="24" height="24">
+            <use href="./images/icons.svg#illustration"></use>
+          </svg>
+        </a>
+      </li>
+
+      <li class="mobile-social-item">
+        <a class="mobile-social-link" href="#" aria-label="X">
+          <svg class="mobile-social-icon" width="24" height="24">
+            <use href="./images/icons.svg#twitter"></use>
+          </svg>
+        </a>
+      </li>
+
+      <li class="mobile-social-item">
+        <a class="mobile-social-link" href="#" aria-label="Facebook">
+          <svg class="mobile-social-icon" width="24" height="24">
+            <use href="./images/icons.svg#facebook"></use>
+          </svg>
+        </a>
+      </li>
+
+      <li class="mobile-social-item">
+        <a class="mobile-social-link" href="#" aria-label="LinkedIn">
+          <svg class="mobile-social-icon" width="24" height="24">
+            <use href="./images/icons.svg#linkedin"></use>
+          </svg>
+        </a>
+      </li>
+    </ul>
+
+  </div>
+</div>
     <!-- modal window -->
-<div id="modal" class="backdrop  ">
+<div id="modal" class="backdrop">
   <div class="modal">
     <button class="modal-close-btn"
      type="button">

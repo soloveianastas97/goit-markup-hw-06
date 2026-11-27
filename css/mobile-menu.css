@@ -42,10 +42,8 @@ display: none;
     cursor: pointer;
     width: 24px;
     height: 24px;
-    top: 32px;
-    right: 32px;
-}
-.mobile-menu-close-icon {
+    top: 24px;
+    right: 24px;
 }
 .mobile-menu-nav {
     margin-bottom: auto;

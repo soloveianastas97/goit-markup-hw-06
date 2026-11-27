@@ -1,6 +1,6 @@
 .section-hero {
   background-color: #2e2f42;
-  padding: 96px 0;
+  padding: 72px 0;
   text-align: center;
   background-image: 
    linear-gradient(180deg,
@@ -52,6 +52,7 @@ color: #fff;
 
 @media only screen and (min-width: 768px) {
   .section-hero{
+    padding: 112px 0;
     background-image: 
    linear-gradient(180deg,
     rgba(46, 47, 66, 0.7) 0%,
